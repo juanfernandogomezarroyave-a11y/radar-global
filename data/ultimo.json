@@ -1,5 +1,5 @@
 {
-  "corte": "2026-11-20",
+  "corte": "2026-11-27",
   "alertas": [
     {
       "id": "FRDE",
@@ -9,130 +9,32 @@
       "nuevo": true
     },
     {
-      "id": "EIS",
-      "nombre": "Israel",
-      "z": -4.040296109034458,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "EEM",
-      "nombre": "Emergentes (amplio)",
-      "z": -3.9978143591100688,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "VIX",
-      "nombre": "VIX (volatilidad acciones)",
-      "z": 3.7703159540269024,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "ARGT",
-      "nombre": "Argentina",
-      "z": -3.701475136568215,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "ORO",
-      "nombre": "Oro",
-      "z": -3.4669851324393295,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "QQQ",
-      "nombre": "Nasdaq 100",
-      "z": -3.443278780007874,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
       "id": "USDILS",
       "nombre": "Dólar / shekel",
-      "z": 3.2950884558532376,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "EWJ",
-      "nombre": "Japón",
-      "z": -3.2206145522716048,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "PLATA",
-      "nombre": "Plata",
-      "z": -3.146737870135973,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "URA",
-      "nombre": "Uranio y nuclear",
-      "z": -3.136546140639298,
-      "nivel": "extremo",
-      "nuevo": true
-    },
-    {
-      "id": "REAL10",
-      "nombre": "Tasa real EE. UU. 10a (TIPS)",
-      "z": 3.0639751479557686,
+      "z": 3.2456049014918884,
       "nivel": "extremo",
       "nuevo": false
     },
     {
-      "id": "SPY",
-      "nombre": "S&P 500 (EE. UU.)",
-      "z": -2.9376779701078264,
-      "nivel": "fuerte",
-      "nuevo": true
+      "id": "EIS",
+      "nombre": "Israel",
+      "z": -3.0085993713537817,
+      "nivel": "extremo",
+      "nuevo": false
     },
     {
-      "id": "COBRE",
-      "nombre": "Cobre",
-      "z": -2.7058694945771866,
+      "id": "ORO",
+      "nombre": "Oro",
+      "z": -2.905191430223188,
       "nivel": "fuerte",
-      "nuevo": true
+      "nuevo": false
     },
     {
-      "id": "EWZ",
-      "nombre": "Brasil",
-      "z": -2.678099509890054,
+      "id": "ARGT",
+      "nombre": "Argentina",
+      "z": -2.8418516070557835,
       "nivel": "fuerte",
-      "nuevo": true
-    },
-    {
-      "id": "EMB",
-      "nombre": "Deuda emergente en dólares",
-      "z": -2.673470730585949,
-      "nivel": "fuerte",
-      "nuevo": true
-    },
-    {
-      "id": "USDBRL",
-      "nombre": "Dólar / real brasileño",
-      "z": 2.651417645246407,
-      "nivel": "fuerte",
-      "nuevo": true
-    },
-    {
-      "id": "VGK",
-      "nombre": "Europa",
-      "z": -2.597839784481855,
-      "nivel": "fuerte",
-      "nuevo": true
-    },
-    {
-      "id": "HYG",
-      "nombre": "Bonos high yield (ETF)",
-      "z": -2.579159050900941,
-      "nivel": "fuerte",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "id": "DE10",
@@ -142,51 +44,72 @@
       "nuevo": false
     },
     {
-      "id": "ICLN",
-      "nombre": "Energías renovables",
-      "z": -2.30771234871955,
-      "nivel": "aviso",
-      "nuevo": true
+      "id": "PLATA",
+      "nombre": "Plata",
+      "z": -2.716998405572121,
+      "nivel": "fuerte",
+      "nuevo": false
     },
     {
-      "id": "EMLC",
-      "nombre": "Deuda emergente en moneda local",
-      "z": -2.2715457425322776,
-      "nivel": "aviso",
-      "nuevo": true
+      "id": "EEM",
+      "nombre": "Emergentes (amplio)",
+      "z": -2.6238756289647784,
+      "nivel": "fuerte",
+      "nuevo": false
     },
     {
-      "id": "EWQ",
-      "nombre": "Francia",
-      "z": -2.2211227526373696,
-      "nivel": "aviso",
-      "nuevo": true
+      "id": "URA",
+      "nombre": "Uranio y nuclear",
+      "z": -2.5302332738235163,
+      "nivel": "fuerte",
+      "nuevo": false
     },
     {
-      "id": "IWM",
-      "nombre": "Russell 2000 (small caps)",
-      "z": -2.1978478653954094,
+      "id": "COBRE",
+      "nombre": "Cobre",
+      "z": -2.5190898807269817,
+      "nivel": "fuerte",
+      "nuevo": false
+    },
+    {
+      "id": "REAL10",
+      "nombre": "Tasa real EE. UU. 10a (TIPS)",
+      "z": 2.473195661956767,
       "nivel": "aviso",
-      "nuevo": true
+      "nuevo": false
+    },
+    {
+      "id": "HYG",
+      "nombre": "Bonos high yield (ETF)",
+      "z": -2.290191476470761,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "QQQ",
+      "nombre": "Nasdaq 100",
+      "z": -2.232270572097318,
+      "nivel": "aviso",
+      "nuevo": false
     },
     {
       "id": "AUDUSD",
       "nombre": "Dólar australiano / dólar",
-      "z": -2.1930942976066894,
+      "z": -2.1971688040599853,
       "nivel": "aviso",
-      "nuevo": true
+      "nuevo": false
     },
     {
-      "id": "DBA",
-      "nombre": "Agrícola amplio (ETF)",
-      "z": -2.0112286797306123,
+      "id": "HYSPR",
+      "nombre": "Spread high yield EE. UU.",
+      "z": 2.121386579765635,
       "nivel": "aviso",
-      "nuevo": true
+      "nuevo": false
     },
     {
-      "id": "US10Y",
-      "nombre": "Tesoro EE. UU. 10 años",
-      "z": 2.30866978689857,
+      "id": "EMB",
+      "nombre": "Deuda emergente en dólares",
+      "z": -2.0177785716151373,
       "nivel": "aviso",
       "nuevo": false
     }
