@@ -1,5 +1,5 @@
 {
-  "corte": "2026-11-27",
+  "corte": "2026-12-04",
   "alertas": [
     {
       "id": "FRDE",
@@ -9,32 +9,11 @@
       "nuevo": true
     },
     {
-      "id": "USDILS",
-      "nombre": "Dólar / shekel",
-      "z": 3.2456049014918884,
+      "id": "REAL10",
+      "nombre": "Tasa real EE. UU. 10a (TIPS)",
+      "z": 3.1236149660854293,
       "nivel": "extremo",
-      "nuevo": false
-    },
-    {
-      "id": "EIS",
-      "nombre": "Israel",
-      "z": -3.0085993713537817,
-      "nivel": "extremo",
-      "nuevo": false
-    },
-    {
-      "id": "ORO",
-      "nombre": "Oro",
-      "z": -2.905191430223188,
-      "nivel": "fuerte",
-      "nuevo": false
-    },
-    {
-      "id": "ARGT",
-      "nombre": "Argentina",
-      "z": -2.8418516070557835,
-      "nivel": "fuerte",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "id": "DE10",
@@ -44,72 +23,114 @@
       "nuevo": false
     },
     {
-      "id": "PLATA",
-      "nombre": "Plata",
-      "z": -2.716998405572121,
+      "id": "ARGT",
+      "nombre": "Argentina",
+      "z": -2.774945508645757,
       "nivel": "fuerte",
       "nuevo": false
     },
     {
-      "id": "EEM",
-      "nombre": "Emergentes (amplio)",
-      "z": -2.6238756289647784,
+      "id": "USDILS",
+      "nombre": "Dólar / shekel",
+      "z": 2.6581369139093103,
       "nivel": "fuerte",
       "nuevo": false
     },
     {
-      "id": "URA",
-      "nombre": "Uranio y nuclear",
-      "z": -2.5302332738235163,
-      "nivel": "fuerte",
-      "nuevo": false
+      "id": "US10Y",
+      "nombre": "Tesoro EE. UU. 10 años",
+      "z": 2.3515244333172998,
+      "nivel": "aviso",
+      "nuevo": true
     },
     {
-      "id": "COBRE",
-      "nombre": "Cobre",
-      "z": -2.5190898807269817,
-      "nivel": "fuerte",
-      "nuevo": false
+      "id": "BE10",
+      "nombre": "Inflación esperada EE. UU. 10a",
+      "z": -2.261238813204122,
+      "nivel": "aviso",
+      "nuevo": true
     },
     {
-      "id": "REAL10",
-      "nombre": "Tasa real EE. UU. 10a (TIPS)",
-      "z": 2.473195661956767,
+      "id": "EMLC",
+      "nombre": "Deuda emergente en moneda local",
+      "z": -2.257547242730266,
+      "nivel": "aviso",
+      "nuevo": true
+    },
+    {
+      "id": "EURUSD",
+      "nombre": "Euro / dólar",
+      "z": -2.1703525961093395,
+      "nivel": "aviso",
+      "nuevo": true
+    },
+    {
+      "id": "EMB",
+      "nombre": "Deuda emergente en dólares",
+      "z": -2.4218203309599025,
       "nivel": "aviso",
       "nuevo": false
     },
     {
       "id": "HYG",
       "nombre": "Bonos high yield (ETF)",
-      "z": -2.290191476470761,
+      "z": -2.4114334292793034,
       "nivel": "aviso",
       "nuevo": false
     },
     {
-      "id": "QQQ",
-      "nombre": "Nasdaq 100",
-      "z": -2.232270572097318,
+      "id": "ORO",
+      "nombre": "Oro",
+      "z": -2.360261967866367,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "EIS",
+      "nombre": "Israel",
+      "z": -2.3260677013456568,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "COBRE",
+      "nombre": "Cobre",
+      "z": -2.2952916172442417,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "PLATA",
+      "nombre": "Plata",
+      "z": -2.2853152475171616,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "EEM",
+      "nombre": "Emergentes (amplio)",
+      "z": -2.276404888957846,
+      "nivel": "aviso",
+      "nuevo": false
+    },
+    {
+      "id": "URA",
+      "nombre": "Uranio y nuclear",
+      "z": -2.2332115731279303,
       "nivel": "aviso",
       "nuevo": false
     },
     {
       "id": "AUDUSD",
       "nombre": "Dólar australiano / dólar",
-      "z": -2.1971688040599853,
+      "z": -2.171504005842632,
       "nivel": "aviso",
       "nuevo": false
     },
     {
-      "id": "HYSPR",
-      "nombre": "Spread high yield EE. UU.",
-      "z": 2.121386579765635,
-      "nivel": "aviso",
-      "nuevo": false
-    },
-    {
-      "id": "EMB",
-      "nombre": "Deuda emergente en dólares",
-      "z": -2.0177785716151373,
+      "id": "QQQ",
+      "nombre": "Nasdaq 100",
+      "z": -2.125570683120998,
       "nivel": "aviso",
       "nuevo": false
     }
